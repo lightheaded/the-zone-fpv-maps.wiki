@@ -7,6 +7,7 @@ every map has a page with its whole camera tour. The facts live in the repositor
 | Map | Area | Buildings | Triangles | File | Pictures |
 |-----|------|-----------|-----------|------|----------|
 | [`tartu`](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu) | 81 km2 | 23,745 | 2.87 M | 126 MB | 4 |
+| [`tartu-old-town`](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-old-town) | 1 km2 | 549 | 0.55 M | 26 MB | 6 |
 | [`tartu-ulejoe`](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-ulejoe) | 1 km2 | 883 | 0.54 M | 26 MB | 4 |
 | [`tartu-vaksali`](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-vaksali) | 1 km2 | 776 | 0.55 M | 27 MB | 5 |
 | [`tartu-annelinn-test`](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-annelinn-test) | 1 km2 | 145 | 0.51 M | 23 MB | 5 |
@@ -16,6 +17,10 @@ every map has a page with its whole camera tour. The facts live in the repositor
 **[tartu](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu)**
 
 [![tartu](https://raw.githubusercontent.com/lightheaded/the-zone-fpv-maps/main/docs/screenshots/tartu-tour-2-cruise.jpg)](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu)
+
+**[tartu-old-town](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-old-town)**
+
+[![tartu-old-town](https://raw.githubusercontent.com/lightheaded/the-zone-fpv-maps/main/docs/screenshots/tartu-old-town-tour-2-raekoja-plats.jpg)](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-old-town)
 
 **[tartu-ulejoe](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-ulejoe)**
 

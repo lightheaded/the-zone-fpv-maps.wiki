@@ -5,6 +5,7 @@
 **Maps**
 
 - [tartu](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu)
+- [tartu-old-town](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-old-town)
 - [tartu-ulejoe](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-ulejoe)
 - [tartu-vaksali](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-vaksali)
 - [tartu-annelinn-test](https://github.com/lightheaded/the-zone-fpv-maps/wiki/tartu-annelinn-test)
